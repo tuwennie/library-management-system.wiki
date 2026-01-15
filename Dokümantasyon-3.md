@@ -24,11 +24,11 @@ Spring Boot'un veritabanı bağlantı ayarları yerel MySQL sunucusuna göre yen
 Bu işlem sonucunda MySQL tarafında library_db isminde bir veritabanı ve içinde books tablosu otomatik olarak oluşturulmuştur.
 Books Tablosu Şeması:
 
-* id (Primary Key, Auto Increment)
-* title (VarChar)
-* author (VarChar)
-* isbn (VarChar, Unique)
-* is_active (Boolean - Soft Delete için)
+* `id (Primary Key, Auto Increment)`
+* `title (VarChar)`
+* `author (VarChar)`
+* `isbn (VarChar, Unique)`
+* `is_active (Boolean - Soft Delete için)`
 
 ## Test ve Doğrulama
 Sistemin kalıcılığı şu senaryo ile doğrulanmıştır:
